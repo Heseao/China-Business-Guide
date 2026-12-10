@@ -1,8 +1,8 @@
 # China Business Guide | 中国企业服务指南
 
-中国企业设立、经营管理与合规知识库。
+中国企业设立、经营管理、合规及境外公司注册知识库。
 
-An independent knowledge base for starting and operating a business in China.
+An independent knowledge base for starting and operating a business in China, and setting up companies in Hong Kong and Singapore.
 
 ## 选择语言 | Choose your language
 
@@ -25,6 +25,7 @@ An independent knowledge base for starting and operating a business in China.
 | [进出口业务](zh/10-Import-Export/README.md) | [Import & Export](en/10-Import-Export/README.md) |
 | [企业合规](zh/11-Compliance/README.md) | [Corporate Compliance](en/11-Compliance/README.md) |
 | [政策资讯](zh/12-Policy-Updates/README.md) | [Policy Updates](en/12-Policy-Updates/README.md) |
+| [海外公司注册（香港、新加坡）](zh/13-Overseas-Company-Registration/README.md) | [Overseas Company Registration (Hong Kong & Singapore)](en/13-Overseas-Company-Registration/README.md) |
 
 ## 业务咨询 | Consulting
 
