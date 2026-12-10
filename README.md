@@ -1,89 +1,49 @@
-# 🌏 China Business Guide | 中国企业服务指南
+# China Business Guide | 中国企业服务指南
 
-**Helping entrepreneurs start, manage and grow their businesses in China.**
+中国企业设立、经营管理与合规知识库。
 
-为中国创业者、企业经营者及海外投资者提供实用的中国企业服务信息。
+An independent knowledge base for starting and operating a business in China.
 
----
+## 选择语言 | Choose your language
 
-## 📖 关于项目 | About
+- [简体中文知识库](zh/README.md)
+- [English Business Guide](en/README.md)
 
-本项目是一个独立的企业服务知识分享平台，持续整理企业设立、经营管理、财税合规及相关业务办理指南。
-
-This is an independent business knowledge platform providing practical information on company formation, business operations, accounting, taxation and corporate compliance in China.
-
-## 📚 业务指南 | Business Guide
+## 业务分类 | Business Topics
 
 | 中文 | English |
-| --- | --- |
-| 🏢 公司注册 | Company Registration |
-| 🏦 银行开户 | Bank Account Opening |
-| 📊 记账报税 | Accounting & Tax Services |
-| 📝 公司变更 | Company Changes |
-| ⚠️ 经营异常 | Business Abnormalities |
-| 📁 公司注销 | Company Deregistration |
-| 🌍 外资企业 | Foreign Investment |
-| 💡 知识产权 | Intellectual Property |
-| 📋 资质许可 | Business Licenses & Permits |
-| 🚢 进出口业务 | Import & Export |
-| ⚖️ 企业合规 | Corporate Compliance |
-| 📰 政策资讯 | Policy Updates |
+|---|---|
+| [公司注册](zh/01-Company-Registration/README.md) | [Company Registration](en/01-Company-Registration/README.md) |
+| [银行开户](zh/02-Bank-Account/README.md) | [Bank Account Opening](en/02-Bank-Account/README.md) |
+| [记账报税](zh/03-Accounting-Tax/README.md) | [Accounting & Tax](en/03-Accounting-Tax/README.md) |
+| [公司变更](zh/04-Company-Changes/README.md) | [Company Changes](en/04-Company-Changes/README.md) |
+| [经营异常](zh/05-Business-Abnormalities/README.md) | [Business Abnormalities](en/05-Business-Abnormalities/README.md) |
+| [公司注销](zh/06-Company-Deregistration/README.md) | [Company Deregistration](en/06-Company-Deregistration/README.md) |
+| [外资企业](zh/07-Foreign-Investment/README.md) | [Foreign Investment](en/07-Foreign-Investment/README.md) |
+| [知识产权](zh/08-Intellectual-Property/README.md) | [Intellectual Property](en/08-Intellectual-Property/README.md) |
+| [资质许可](zh/09-Business-Licenses/README.md) | [Business Licenses & Permits](en/09-Business-Licenses/README.md) |
+| [进出口业务](zh/10-Import-Export/README.md) | [Import & Export](en/10-Import-Export/README.md) |
+| [企业合规](zh/11-Compliance/README.md) | [Corporate Compliance](en/11-Compliance/README.md) |
+| [政策资讯](zh/12-Policy-Updates/README.md) | [Policy Updates](en/12-Policy-Updates/README.md) |
 
-## 🎯 分享内容 | Resources
+## 业务咨询 | Consulting
 
-- 业务办理流程 / Step-by-step Guides
-- 所需材料清单 / Document Checklists
-- 常见问题解答 / FAQs
-- 政策与法规解读 / Policy Updates
-- 企业经营问题 / Business Insights
+欢迎参考本项目自行办理。如果希望节省时间或需要协助，也欢迎联系我咨询或委托办理。
 
-## 🤝 业务咨询 | Business Consulting
+Use these guides independently, or contact me if you need assistance with business procedures.
 
-如果您有充足的时间，可以参考本项目的相关指南自行办理。
+- WeChat / 微信：ZL199109808
+- Email / 邮箱：[xintg188@gmail.com](mailto:xintg188@gmail.com)
+- WhatsApp：[+852 62426750](https://wa.me/85262426750)
 
-如果您希望节省时间、降低沟通成本，或者遇到复杂的企业业务问题，也欢迎联系我进行咨询或委托办理。
+[更多联系信息 | Contact details](CONTACT.md)
 
-You are welcome to use these guides to handle business procedures independently. If you need professional assistance or prefer to outsource business-related tasks, feel free to contact me.
+## 免责声明 | Disclaimer
 
-## 📮 联系方式 | Contact
+本项目为独立知识分享项目，当前为基础指南，未逐项核验最新政策及地方办理要求。内容仅供参考，不构成法律、财税或投资建议。请以主管部门及相关机构的实际要求为准。
 
-欢迎咨询中国企业设立、财税服务、银行开户、企业合规及相关业务。
+This independent project provides introductory guidance only. Current policies and local requirements have not been individually verified. Nothing here constitutes legal, tax or investment advice. Confirm requirements with the relevant authorities and institutions.
 
-Feel free to contact me for company registration, banking, accounting, taxation and business consulting services in China.
+欢迎 Star 收藏及通过 Issues 提出建议。请勿公开发布敏感资料。
 
-| 联系方式 / Contact | 联系信息 / Details |
-| --- | --- |
-| WeChat / 微信 | ZL199109808 |
-| Email / 邮箱 | [xintg188@gmail.com](mailto:xintg188@gmail.com) |
-| WhatsApp | [+852 62426750](https://wa.me/85262426750) |
-
-支持中文及英文业务咨询。
-
-Business inquiries in Chinese and English are welcome.
-
-
-## 📢 意见与交流 | Feedback
-
-欢迎通过 GitHub Issues 提出问题、分享经验或补充相关信息。
-
-Questions, suggestions and contributions are welcome through GitHub Issues.
-
-## ⭐ 支持项目 | Support
-
-如果本项目对您有所帮助，欢迎点击右上角的 Star 收藏本项目。
-
-If you find this project helpful, please give it a Star.
-
-## ⚠️ 免责声明 | Disclaimer
-
-本项目为独立知识分享项目，内容仅供学习和参考，不构成正式的法律、财税或投资建议。实际办理要求以相关主管部门及机构的最新规定为准。
-
-This independent project is for informational purposes only and does not constitute legal, tax or investment advice.
-
----
-
-**China Business Guide**
-
-让企业服务更简单，让商业信息更透明。
-
-Making business services simpler and business information more accessible.
+Stars and feedback via Issues are welcome. Do not post sensitive information publicly.

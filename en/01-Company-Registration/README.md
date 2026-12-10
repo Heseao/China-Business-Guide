@@ -1,0 +1,15 @@
+# Company Registration
+
+[Index](../README.md) · [中文](../../zh/01-Company-Registration/README.md) · [Contact](../../CONTACT.md)
+
+## Workflow
+
+Confirm entity type, name, business scope and address; prepare documents; apply for registration; obtain the license and arrange post-registration tasks.
+
+## Typical documents
+
+Investor identification, articles of association, address evidence and appointment documents, as applicable.
+
+## Important notes
+
+This is a general preparation framework, not a verified current or exhaustive checklist. Confirm requirements, fees and timelines with the relevant local authority or institution.
