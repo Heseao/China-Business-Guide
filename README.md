@@ -47,9 +47,20 @@ You are welcome to use these guides to handle business procedures independently.
 
 ## 📮 联系方式 | Contact
 
-- WeChat / 微信：ZL199109808
-- Email / 邮箱：xintg188@gmail.com
-- WhatsApp：+852 62426750
+欢迎咨询中国企业设立、财税服务、银行开户、企业合规及相关业务。
+
+Feel free to contact me for company registration, banking, accounting, taxation and business consulting services in China.
+
+| 联系方式 / Contact | 联系信息 / Details |
+| --- | --- |
+| WeChat / 微信 | ZL199109808 |
+| Email / 邮箱 | [xintg188@gmail.com](mailto:xintg188@gmail.com) |
+| WhatsApp | [+852 62426750](https://wa.me/85262426750) |
+
+支持中文及英文业务咨询。
+
+Business inquiries in Chinese and English are welcome.
+
 
 ## 📢 意见与交流 | Feedback
 
