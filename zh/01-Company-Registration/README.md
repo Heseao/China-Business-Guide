@@ -7,6 +7,7 @@
 - [01. 如何在网上注册一家公司？公司注册全流程指南](registration-process.md)
 - [02. 第一次创业，注册资本填多少比较合适？](registered-capital.md)
 - [03. 没有办公室，可以注册公司吗？](company-address.md)
+- [04. 第一次创业，注册一家公司到底需要多少钱？](registration-cost.md)
 
 ## 办理思路
 
