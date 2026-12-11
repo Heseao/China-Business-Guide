@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/01-Company-Registration/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. How to Register a Company Online in China: A Step-by-Step Guide](registration-process.md)
+
 ## Workflow
 
 Confirm entity type, name, business scope and address; prepare documents; apply for registration; obtain the license and arrange post-registration tasks.
