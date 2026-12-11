@@ -6,6 +6,7 @@
 
 - [01. How to Register a Company Online in China: A Step-by-Step Guide](registration-process.md)
 - [02. Starting Your First Business in China: How Much Registered Capital Should You Choose?](registered-capital.md)
+- [03. Can You Register a Company in China Without an Office?](company-address.md)
 
 ## Workflow
 
