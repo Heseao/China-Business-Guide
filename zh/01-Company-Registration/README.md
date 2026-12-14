@@ -11,6 +11,7 @@
 - [05. 第一次创业，注册公司还是个体工商户？](company-vs-individual-business.md)
 - [06. 一个人可以注册公司吗？还需要找人当监事吗？](single-shareholder-company.md)
 - [07. 和朋友合伙创业，股权应该怎么分？](founder-equity-split.md)
+- [08. 注册公司，经营范围应该怎么填写？](business-scope.md)
 
 ## 公司注册流程
 

@@ -11,6 +11,7 @@
 - [05. Starting Your First Business in China: An LLC or an Individual Business?](company-vs-individual-business.md)
 - [06. Can You Register a Company on Your Own in China? Do You Need a Supervisor?](single-shareholder-company.md)
 - [07. Starting a Business with Friends in China: How Should You Split Equity?](founder-equity-split.md)
+- [08. How to Describe Your Business Scope When Registering a Company in China](business-scope.md)
 
 ## How to register a company
 
