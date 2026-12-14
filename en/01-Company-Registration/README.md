@@ -8,6 +8,7 @@
 - [02. Starting Your First Business in China: How Much Registered Capital Should You Choose?](registered-capital.md)
 - [03. Can You Register a Company in China Without an Office?](company-address.md)
 - [04. Starting Your First Business: How Much Does It Cost to Register a Company in China?](registration-cost.md)
+- [05. Starting Your First Business in China: An LLC or an Individual Business?](company-vs-individual-business.md)
 
 ## Workflow
 
