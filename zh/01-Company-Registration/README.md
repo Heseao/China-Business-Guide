@@ -9,6 +9,7 @@
 - [03. 没有办公室，可以注册公司吗？](company-address.md)
 - [04. 第一次创业，注册一家公司到底需要多少钱？](registration-cost.md)
 - [05. 第一次创业，注册公司还是个体工商户？](company-vs-individual-business.md)
+- [06. 一个人可以注册公司吗？还需要找人当监事吗？](single-shareholder-company.md)
 
 ## 公司注册流程
 

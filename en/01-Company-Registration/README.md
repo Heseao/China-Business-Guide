@@ -9,6 +9,7 @@
 - [03. Can You Register a Company in China Without an Office?](company-address.md)
 - [04. Starting Your First Business: How Much Does It Cost to Register a Company in China?](registration-cost.md)
 - [05. Starting Your First Business in China: An LLC or an Individual Business?](company-vs-individual-business.md)
+- [06. Can You Register a Company on Your Own in China? Do You Need a Supervisor?](single-shareholder-company.md)
 
 ## How to register a company
 
