@@ -10,6 +10,7 @@
 - [04. Starting Your First Business: How Much Does It Cost to Register a Company in China?](registration-cost.md)
 - [05. Starting Your First Business in China: An LLC or an Individual Business?](company-vs-individual-business.md)
 - [06. Can You Register a Company on Your Own in China? Do You Need a Supervisor?](single-shareholder-company.md)
+- [07. Starting a Business with Friends in China: How Should You Split Equity?](founder-equity-split.md)
 
 ## How to register a company
 
