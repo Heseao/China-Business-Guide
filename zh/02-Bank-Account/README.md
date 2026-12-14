@@ -5,6 +5,7 @@
 ## 专题文章
 
 - [01. 注册公司后，一定要开对公账户吗？](business-account-requirement.md)
+- [02. 公司银行开户需要准备哪些材料？开户流程及注意事项](account-opening-guide.md)
 
 ## 公司第一次开对公账户，怎么选银行？
 
