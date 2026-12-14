@@ -2,14 +2,25 @@
 
 [Index](../README.md) · [中文](../../zh/02-Bank-Account/README.md) · [Contact](../../CONTACT.md)
 
-## Workflow
+## Choosing a bank for your first business account
 
-Select a bank; confirm account type and due diligence requirements; submit documents and complete verification.
+A company may have only one basic RMB deposit account. It can use this account for day-to-day payments, receipts and payroll.
 
-## Typical documents
+1. **Estimate your needs.** List monthly transfer volumes, your largest payment and the number of employees on payroll. For cross-border receipts, check that the branch handles the transactions you expect.
+2. **Compare two or three branches.** Give each the same list and ask about fees, transfer limits, how to raise those limits and where to apply.
+3. **Book an appointment.** Ask who must attend, how the bank verifies the legal representative's intention to open the account and whether it will check the business premises.
+4. **Test the account.** Verify the account name and number, set up payment initiation and approval permissions, and check that you can download transaction receipts and statements.
 
-Business license, identification, authorization and business background documents.
+## What to prepare
 
-## Important notes
+| Category | Details |
+|---|---|
+| Company | Business license and seals for the bank's specimen seal record. Ask which originals or electronic credentials it accepts. |
+| People | The legal representative's ID. If an agent applies, also bring the agent's ID and authorization. |
+| Operations | Be ready to explain your operating address, business model, main payers and payees, and beneficial ownership as requested. |
 
-This is a general preparation framework, not a verified current or exhaustive checklist. Confirm requirements, fees and timelines with the relevant local authority or institution.
+## Costs and limits to check
+
+- **Compare first-year and renewal costs.** Itemize account maintenance, online banking, transfers and text alerts. Ask what happens when introductory rates expire.
+- **Check usable limits.** If you regularly pay large supplier invoices, confirm both per-transfer and daily caps. Raising them may require a separate application.
+- **Be upfront if you have no orders yet.** Ask whether the branch accepts lease documents, a business plan or records of negotiations. Never fabricate contracts or transactions.

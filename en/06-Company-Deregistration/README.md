@@ -2,14 +2,22 @@
 
 [Index](../README.md) · [中文](../../zh/06-Company-Deregistration/README.md) · [Contact](../../CONTACT.md)
 
-## Workflow
+## Choose the right deregistration procedure
 
-Review liabilities and tax status; determine the applicable deregistration route; complete required liquidation and filings; close remaining accounts.
+| Route | When it applies | Key documents |
+|---|---|---|
+| Simplified deregistration | The company never incurred debts or has settled them, has cleared wages, social insurance, taxes and other obligations, meets the remaining conditions and falls under no exclusion. | Deregistration application and written undertaking from all investors, among other items. |
+| Standard deregistration | The company cannot use the simplified route but can complete liquidation according to law. | Basis for dissolution, approved liquidation report, and tax clearance and public notice records where required. |
 
-## Typical documents
+## From stopping operations to deregistration
 
-Business license, shareholder resolutions, liquidation and tax documents, as applicable.
+1. **Take stock.** Check bank balances, receivables, payables, inventory, rental deposits, employee arrangements, invoices and unfinished contracts.
+2. **Select a route.** For simplified deregistration, publish the investors' undertaking and other required information for 20 days. If no one objects during that period, apply for deregistration as required.
+3. **For the standard route, complete liquidation.** Adopt and disclose the dissolution decision, organize liquidation, notify creditors and publish a notice. Address claims, debts, employee entitlements and taxes. Obtain approval of the liquidation report before applying for deregistration.
+4. **Close remaining accounts and records.** Time bank account closure around settlements and tax refunds. Check social insurance, housing provident fund, customs and permit records. Designate a custodian for books and archives.
 
-## Important notes
+## Risks to check before closing
 
-This is a general preparation framework, not a verified current or exhaustive checklist. Confirm requirements, fees and timelines with the relevant local authority or institution.
+- **Check debts even if you never issued invoices.** Rent, employee advances, customer prepayments and unpaid service fees may still need settlement.
+- **Confirm where refunds will go.** Check for outstanding deposits, tax refunds and platform balances before closing accounts.
+- **If assets cannot cover debts,** the liquidation group must apply to the people's court for bankruptcy liquidation in accordance with law. Never use an inaccurate undertaking to obtain simplified deregistration.

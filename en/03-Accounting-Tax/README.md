@@ -2,14 +2,24 @@
 
 [Index](../README.md) · [中文](../../zh/03-Accounting-Tax/README.md) · [Contact](../../CONTACT.md)
 
-## Workflow
+## What to do each filing period
 
-Set up accounting records; collect evidence; maintain books; file applicable returns and reconcile taxes.
+1. **Check the filing schedule.** Review tax and fee obligations, reporting periods and deadlines in the electronic tax portal. Assign responsibility for gathering documents, filing and payment.
+2. **Gather records.** Organize sales, purchases, payroll and expense documents by month. Flag refunds, deposits and transactions with shareholders separately.
+3. **Reconcile accounts.** Match each bank and platform transaction to its records. Flag deliveries awaiting payment and payments awaiting invoices for your accountant.
+4. **File and verify.** Check that the authority accepted the return. If tax is due, confirm the debit and bank balance separately. Keep the return and proof of payment.
 
-## Typical documents
+## What to send your accountant each month
 
-Invoices, bank statements, contracts, payroll and other transaction records.
+| Activity | Records |
+|---|---|
+| Sales and refunds | Contracts or orders, delivery records, invoice details, platform settlement statements and refunds. |
+| Purchases and expenses | Purchase orders, invoices, payment records and expense claims. Include acceptance records for major equipment purchases. |
+| Payroll and staffing | Payroll, new hires and departures, social insurance and housing provident fund contributions. |
+| Cash movements | Statements and receipts for all accounts, with explanations for loans, capital contributions and advances. |
 
-## Important notes
+## Three common mistakes
 
-This is a general preparation framework, not a verified current or exhaustive checklist. Confirm requirements, fees and timelines with the relevant local authority or institution.
+- **Ignoring sales until invoicing.** Report delivered orders and completed services to your accountant to determine when to recognize revenue and account for tax.
+- **Entering zeros because there were no sales.** Record actual expenses such as rent and wages. Check each filing obligation and figure separately.
+- **Leaving all checks to a bookkeeping provider.** Obtain filing results each period, review sales, taxes and outstanding issues, and agree on how to transfer accounting data and supporting records.
