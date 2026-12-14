@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/02-Bank-Account/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. Do You Need a Business Bank Account After Registering a Company in China?](business-account-requirement.md)
+
 ## Choosing a bank for your first business account
 
 A company may have only one basic RMB deposit account. It can use this account for day-to-day payments, receipts and payroll.
