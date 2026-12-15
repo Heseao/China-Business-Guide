@@ -5,6 +5,7 @@
 ## 专题文章
 
 - [01. 公司注册后，没有业务也需要记账报税吗？](no-business-tax-filing.md)
+- [02. 公司自己记账，还是找代理记账？](in-house-vs-outsourced-bookkeeping.md)
 
 ## 新公司每个申报期要做什么？
 
