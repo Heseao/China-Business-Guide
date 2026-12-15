@@ -7,6 +7,7 @@
 - [01. Do You Need a Business Bank Account After Registering a Company in China?](business-account-requirement.md)
 - [02. Opening a Business Bank Account in China: Documents, Steps and Key Considerations](account-opening-guide.md)
 - [03. Basic and General Deposit Accounts in China: Does Your Company Need Both?](basic-vs-general-account.md)
+- [04. How to Raise Your Business Bank Account Transfer Limits in China](transfer-limits.md)
 
 ## Choosing a bank for your first business account
 
