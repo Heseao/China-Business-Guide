@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/03-Accounting-Tax/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. Does a New Company in China Need to Keep Books and File Taxes Before It Starts Trading?](no-business-tax-filing.md)
+
 ## What to do each filing period
 
 1. **Check the filing schedule.** Review tax and fee obligations, reporting periods and deadlines in the electronic tax portal. Assign responsibility for gathering documents, filing and payment.
