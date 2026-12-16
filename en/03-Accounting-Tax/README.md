@@ -6,6 +6,7 @@
 
 - [01. Does a New Company in China Need to Keep Books and File Taxes Before It Starts Trading?](no-business-tax-filing.md)
 - [02. Should Your Company Keep Its Books In-House or Outsource Bookkeeping?](in-house-vs-outsourced-bookkeeping.md)
+- [03. Small-Scale or General VAT Taxpayer in China? How to Choose for a New Company](small-scale-vs-general-vat.md)
 
 ## What to do each filing period
 
