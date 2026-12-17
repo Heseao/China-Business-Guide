@@ -6,6 +6,7 @@
 
 - [01. Can You Rename Your Company in China? What to Update Afterward](company-name-change.md)
 - [02. Changing a Company’s Legal Representative in China: What Should You Check?](legal-representative-change.md)
+- [03. What Taxes Apply When Shareholders Transfer Equity in a Chinese Company?](equity-transfer-taxes.md)
 
 ## Identify everything the change affects
 
