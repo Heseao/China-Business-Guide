@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/04-Company-Changes/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. Can You Rename Your Company in China? What to Update Afterward](company-name-change.md)
+
 ## Identify everything the change affects
 
 1. **Make a before-and-after list.** Record current details, proposed changes, effective dates and affected contracts, licenses and accounts.
