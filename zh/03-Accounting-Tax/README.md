@@ -7,6 +7,7 @@
 - [01. 公司注册后，没有业务也需要记账报税吗？](no-business-tax-filing.md)
 - [02. 公司自己记账，还是找代理记账？](in-house-vs-outsourced-bookkeeping.md)
 - [03. 小规模纳税人和一般纳税人有什么区别？新公司应该怎么选？](small-scale-vs-general-vat.md)
+- [04. 开一家公司，平时需要交哪些税？](common-business-taxes.md)
 
 ## 新公司每个申报期要做什么？
 
