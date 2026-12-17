@@ -8,6 +8,7 @@
 - [02. Should Your Company Keep Its Books In-House or Outsource Bookkeeping?](in-house-vs-outsourced-bookkeeping.md)
 - [03. Small-Scale or General VAT Taxpayer in China? How to Choose for a New Company](small-scale-vs-general-vat.md)
 - [04. What Taxes Does a Company in China Typically Pay?](common-business-taxes.md)
+- [05. What Is a Zero Tax Return? The Risks of Filing Zero Returns Over Time in China](zero-tax-returns.md)
 
 ## What to do each filing period
 

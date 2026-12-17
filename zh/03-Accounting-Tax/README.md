@@ -8,6 +8,7 @@
 - [02. 公司自己记账，还是找代理记账？](in-house-vs-outsourced-bookkeeping.md)
 - [03. 小规模纳税人和一般纳税人有什么区别？新公司应该怎么选？](small-scale-vs-general-vat.md)
 - [04. 开一家公司，平时需要交哪些税？](common-business-taxes.md)
+- [05. 什么是零申报？公司长期零申报有什么风险？](zero-tax-returns.md)
 
 ## 新公司每个申报期要做什么？
 
