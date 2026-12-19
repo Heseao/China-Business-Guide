@@ -6,6 +6,7 @@
 
 - [01. 公司被列入经营异常名录，会有什么影响？](abnormal-operations-list.md)
 - [02. 公司注册地址异常了，怎么解除？](registered-address-issue.md)
+- [03. 公司忘记做工商年报了，怎么办？](overdue-annual-report.md)
 
 ## 被列入经营异常名录后怎么处理？
 
