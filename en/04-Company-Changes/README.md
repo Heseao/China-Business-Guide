@@ -9,6 +9,7 @@
 - [03. What Taxes Apply When Shareholders Transfer Equity in a Chinese Company?](equity-transfer-taxes.md)
 - [04. Can You Transfer Equity for Zero Yuan in China? What Taxes Might You Owe?](zero-price-equity-transfer.md)
 - [05. How Can a Shareholder Exit a Limited Liability Company in China?](shareholder-exit.md)
+- [06. Can a Company Reduce Its Registered Capital in China? What Are the Risks?](capital-reduction.md)
 
 ## Identify everything the change affects
 

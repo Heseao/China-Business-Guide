@@ -9,6 +9,7 @@
 - [03. 公司股东变更，股权转让需要交哪些税？](equity-transfer-taxes.md)
 - [04. 公司股权可以0元转让吗？需要交税吗？](zero-price-equity-transfer.md)
 - [05. 公司股东想退出，有哪些方式？](shareholder-exit.md)
+- [06. 公司注册资本可以减少吗？减资有哪些风险？](capital-reduction.md)
 
 ## 先确定哪些信息要一起改
 
