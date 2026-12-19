@@ -5,6 +5,7 @@
 ## Articles
 
 - [01. Should You Deregister, Sell or Keep a Company in China That Has Stopped Trading?](close-sell-or-keep.md)
+- [02. How Do You Deregister a Company in China?](deregistration-steps.md)
 
 ## Choose the right deregistration procedure
 
