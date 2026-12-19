@@ -7,6 +7,7 @@
 - [01. 公司可以随便改名字吗？改名后还需要办理哪些手续？](company-name-change.md)
 - [02. 公司变更法定代表人，需要注意什么？](legal-representative-change.md)
 - [03. 公司股东变更，股权转让需要交哪些税？](equity-transfer-taxes.md)
+- [04. 公司股权可以0元转让吗？需要交税吗？](zero-price-equity-transfer.md)
 
 ## 先确定哪些信息要一起改
 
