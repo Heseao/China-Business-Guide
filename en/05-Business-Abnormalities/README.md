@@ -5,6 +5,7 @@
 ## Articles
 
 - [01. What Happens When a Company Is Placed on China’s Abnormal Operations List?](abnormal-operations-list.md)
+- [02. How Do You Clear a Registered Address Issue in China?](registered-address-issue.md)
 
 ## What to do if your company appears on the abnormal operations list
 
