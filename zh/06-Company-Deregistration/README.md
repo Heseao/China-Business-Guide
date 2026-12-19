@@ -8,6 +8,7 @@
 - [02. 注销一家公司，需要办理哪些手续？](deregistration-steps.md)
 - [03. 简易注销和普通注销有什么区别？](simplified-vs-standard.md)
 - [04. 注销一家公司需要多少钱？为什么有的公司注销这么贵？](deregistration-costs.md)
+- [05. 公司注册后一直没有经营，注销麻烦吗？](never-traded.md)
 
 ## 先判断适用哪种注销程序
 

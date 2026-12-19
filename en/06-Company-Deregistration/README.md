@@ -8,6 +8,7 @@
 - [02. How Do You Deregister a Company in China?](deregistration-steps.md)
 - [03. Simplified vs. Standard Company Deregistration in China: What’s the Difference?](simplified-vs-standard.md)
 - [04. How Much Does It Cost to Deregister a Company in China, and Why Do Fees Vary So Much?](deregistration-costs.md)
+- [05. How Hard Is It to Deregister a Company in China That Never Started Trading?](never-traded.md)
 
 ## Choose the right deregistration procedure
 
