@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/06-Company-Deregistration/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. Should You Deregister, Sell or Keep a Company in China That Has Stopped Trading?](close-sell-or-keep.md)
+
 ## Choose the right deregistration procedure
 
 | Route | When it applies | Key documents |

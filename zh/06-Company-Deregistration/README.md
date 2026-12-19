@@ -2,6 +2,10 @@
 
 [目录](../README.md) · [English](../../en/06-Company-Deregistration/README.md) · [联系方式](../../CONTACT.md)
 
+## 专题文章
+
+- [01. 公司不经营了，是注销、转让，还是继续保留？](close-sell-or-keep.md)
+
 ## 先判断适用哪种注销程序
 
 | 路径 | 适用情况 | 关键材料 |
