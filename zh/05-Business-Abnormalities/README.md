@@ -2,6 +2,10 @@
 
 [目录](../README.md) · [English](../../en/05-Business-Abnormalities/README.md) · [联系方式](../../CONTACT.md)
 
+## 专题文章
+
+- [01. 公司被列入经营异常名录，会有什么影响？](abnormal-operations-list.md)
+
 ## 被列入经营异常名录后怎么处理？
 
 以下针对市场监管部门公示的企业经营异常名录。税务非正常户、银行账户受限需要分别查明原因。
