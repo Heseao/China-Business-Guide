@@ -6,6 +6,7 @@
 
 - [01. 公司不经营了，是注销、转让，还是继续保留？](close-sell-or-keep.md)
 - [02. 注销一家公司，需要办理哪些手续？](deregistration-steps.md)
+- [03. 简易注销和普通注销有什么区别？](simplified-vs-standard.md)
 
 ## 先判断适用哪种注销程序
 

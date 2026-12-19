@@ -6,6 +6,7 @@
 
 - [01. Should You Deregister, Sell or Keep a Company in China That Has Stopped Trading?](close-sell-or-keep.md)
 - [02. How Do You Deregister a Company in China?](deregistration-steps.md)
+- [03. Simplified vs. Standard Company Deregistration in China: What’s the Difference?](simplified-vs-standard.md)
 
 ## Choose the right deregistration procedure
 
