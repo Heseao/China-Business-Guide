@@ -8,6 +8,7 @@
 - [02. 公司变更法定代表人，需要注意什么？](legal-representative-change.md)
 - [03. 公司股东变更，股权转让需要交哪些税？](equity-transfer-taxes.md)
 - [04. 公司股权可以0元转让吗？需要交税吗？](zero-price-equity-transfer.md)
+- [05. 公司股东想退出，有哪些方式？](shareholder-exit.md)
 
 ## 先确定哪些信息要一起改
 

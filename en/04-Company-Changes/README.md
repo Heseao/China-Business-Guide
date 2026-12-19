@@ -8,6 +8,7 @@
 - [02. Changing a Company’s Legal Representative in China: What Should You Check?](legal-representative-change.md)
 - [03. What Taxes Apply When Shareholders Transfer Equity in a Chinese Company?](equity-transfer-taxes.md)
 - [04. Can You Transfer Equity for Zero Yuan in China? What Taxes Might You Owe?](zero-price-equity-transfer.md)
+- [05. How Can a Shareholder Exit a Limited Liability Company in China?](shareholder-exit.md)
 
 ## Identify everything the change affects
 
