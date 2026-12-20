@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/07-Foreign-Investment/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. Can Foreign Nationals Register a Company in China?](foreign-founder.md)
+
 ## Setting up a foreign-invested company in mainland China
 
 1. **Check market access.** Describe your products, services and location. Check the applicable foreign investment negative list and industry licensing rules.
