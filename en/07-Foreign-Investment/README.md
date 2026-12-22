@@ -6,6 +6,7 @@
 
 - [01. Can Foreign Nationals Register a Company in China?](foreign-founder.md)
 - [02. Can Foreign Nationals Register a Company in China Without Traveling There?](remote-registration.md)
+- [03. How Do Foreign-Invested and Domestically Invested Companies Differ in China?](foreign-vs-domestic.md)
 
 ## Setting up a foreign-invested company in mainland China
 

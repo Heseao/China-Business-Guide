@@ -6,6 +6,7 @@
 
 - [01. 外国人可以在中国注册公司吗？](foreign-founder.md)
 - [02. 外国人不来中国，可以注册公司吗？](remote-registration.md)
+- [03. 外资公司和内资公司有什么区别？](foreign-vs-domestic.md)
 
 ## 境外投资者在中国内地设立公司
 
