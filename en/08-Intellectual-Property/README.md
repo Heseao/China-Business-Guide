@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/08-Intellectual-Property/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. Do I Need a Trademark After Registering My Company?](company-trademark.md)
+
 ## What do you need to protect?
 
 | Business asset | Protection to consider | What to prepare |

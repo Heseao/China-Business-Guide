@@ -2,6 +2,10 @@
 
 [目录](../README.md) · [English](../../en/08-Intellectual-Property/README.md) · [联系方式](../../CONTACT.md)
 
+## 专题文章
+
+- [01. 注册了公司，还需要注册商标吗？](company-trademark.md)
+
 ## 先判断要保护什么
 
 | 经营中产生的成果 | 优先考虑 | 开始前准备 |
