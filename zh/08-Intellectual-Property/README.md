@@ -5,6 +5,7 @@
 ## 专题文章
 
 - [01. 注册了公司，还需要注册商标吗？](company-trademark.md)
+- [02. 注册一个商标需要多少钱？多久能注册成功？](trademark-cost-time.md)
 
 ## 先判断要保护什么
 

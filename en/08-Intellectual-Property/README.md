@@ -5,6 +5,7 @@
 ## Articles
 
 - [01. Do I Need a Trademark After Registering My Company?](company-trademark.md)
+- [02. How Much Does It Cost to Register a Trademark in China, and How Long Does It Take?](trademark-cost-time.md)
 
 ## What do you need to protect?
 
