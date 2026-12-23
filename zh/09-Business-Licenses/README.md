@@ -6,6 +6,7 @@
 
 - [01. 有了营业执照，就可以直接经营了吗？](business-license-permits.md)
 - [02. 食品经营许可证和预包装食品备案有什么区别？](food-permit-vs-filing.md)
+- [03. 开一家餐饮店，需要办理哪些证件？](restaurant-permits.md)
 
 ## 开店前先判断需要许可还是备案
 
