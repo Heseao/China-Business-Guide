@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/10-Import-Export/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. What Does a Company in China Need to Do to Start Importing or Exporting?](import-export-setup.md)
+
 ## Your first shipment under general trade
 
 This example assumes a mainland Chinese company acts as the consignee of imports or consignor of exports in its own name.
