@@ -7,6 +7,7 @@
 - [01. Do I Need a Trademark After Registering My Company?](company-trademark.md)
 - [02. How Much Does It Cost to Register a Trademark in China, and How Long Does It Take?](trademark-cost-time.md)
 - [03. How Do You Choose Among the 45 Trademark Classes in China?](trademark-classes.md)
+- [04. What Should You Do If Your Trademark Application Is Refused in China?](trademark-refusal.md)
 
 ## What do you need to protect?
 
