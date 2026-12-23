@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/09-Business-Licenses/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. Can You Start Operating as Soon as You Get a Business License in China?](business-license-permits.md)
+
 ## Does your shop need a permit or a filing?
 
 For ordinary food shops and restaurants, list what you will sell and prepare on site before choosing a procedure.

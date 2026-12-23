@@ -2,6 +2,10 @@
 
 [目录](../README.md) · [English](../../en/09-Business-Licenses/README.md) · [联系方式](../../CONTACT.md)
 
+## 专题文章
+
+- [01. 有了营业执照，就可以直接经营了吗？](business-license-permits.md)
+
 ## 开店前先判断需要许可还是备案
 
 以普通食品零售店和餐饮门店为例。先列出实际销售和加工活动，再判断适用手续。
