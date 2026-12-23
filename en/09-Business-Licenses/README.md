@@ -5,6 +5,7 @@
 ## Articles
 
 - [01. Can You Start Operating as Soon as You Get a Business License in China?](business-license-permits.md)
+- [02. How Does a Food Business Permit Differ from a Prepackaged Food Filing in China?](food-permit-vs-filing.md)
 
 ## Does your shop need a permit or a filing?
 
