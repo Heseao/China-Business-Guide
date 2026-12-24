@@ -8,6 +8,7 @@
 - [02. Do You Need a Foreign Currency Account for International Trade in China?](foreign-currency-account.md)
 - [03. Can Overseas Customers Pay for Goods Directly Into a Personal Account in China?](personal-account-payments.md)
 - [04. What Is an Export Tax Refund in China, and Which Businesses Can Apply?](export-tax-refunds.md)
+- [05. How Do You Claim an Export Tax Refund in China, and When Will You Receive It?](export-refund-process.md)
 
 ## Your first shipment under general trade
 
