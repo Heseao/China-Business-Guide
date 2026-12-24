@@ -6,6 +6,7 @@
 
 - [01. 公司想做进出口业务，需要办理哪些手续？](import-export-setup.md)
 - [02. 做外贸，一定要开外币账户吗？](foreign-currency-account.md)
+- [03. 境外客户的货款，可以直接打到个人账户吗？](personal-account-payments.md)
 
 ## 第一票一般贸易货物怎么安排？
 

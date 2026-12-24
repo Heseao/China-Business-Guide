@@ -6,6 +6,7 @@
 
 - [01. What Does a Company in China Need to Do to Start Importing or Exporting?](import-export-setup.md)
 - [02. Do You Need a Foreign Currency Account for International Trade in China?](foreign-currency-account.md)
+- [03. Can Overseas Customers Pay for Goods Directly Into a Personal Account in China?](personal-account-payments.md)
 
 ## Your first shipment under general trade
 
