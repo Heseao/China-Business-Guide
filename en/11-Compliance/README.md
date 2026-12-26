@@ -2,6 +2,10 @@
 
 [Index](../README.md) · [中文](../../zh/11-Compliance/README.md) · [Contact](../../CONTACT.md)
 
+## Articles
+
+- [01. What Are the Risks of Serving as a Company’s Legal Representative in China?](legal-representative-risks.md)
+
 ## Build a company compliance calendar
 
 Track recurring obligations separately from those triggered by events. Adjust internal review frequency to suit your business.

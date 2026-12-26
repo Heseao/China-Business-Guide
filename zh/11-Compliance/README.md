@@ -2,6 +2,10 @@
 
 [目录](../README.md) · [English](../../en/11-Compliance/README.md) · [联系方式](../../CONTACT.md)
 
+## 专题文章
+
+- [01. 当公司的法定代表人，需要承担哪些风险？](legal-representative-risks.md)
+
 ## 给公司建立一张合规日历
 
 把周期性义务和发生特定事项才触发的义务分开记录。下表中的内部检查频率可按企业规模调整。
