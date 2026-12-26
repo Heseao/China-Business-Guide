@@ -6,6 +6,7 @@
 
 - [01. What Are the Risks of Serving as a Company’s Legal Representative in China?](legal-representative-risks.md)
 - [02. Should I Let a Friend Use My ID Card to Register a Company in China?](id-card-company-registration.md)
+- [03. Do Shareholders Have to Use Personal Assets to Pay Company Debts in China?](shareholder-liability.md)
 
 ## Build a company compliance calendar
 
