@@ -5,6 +5,7 @@
 ## 专题文章
 
 - [01. 当公司的法定代表人，需要承担哪些风险？](legal-representative-risks.md)
+- [02. 朋友想用我的身份证注册公司，可以吗？](id-card-company-registration.md)
 
 ## 给公司建立一张合规日历
 
